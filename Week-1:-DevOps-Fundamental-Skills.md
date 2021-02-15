@@ -32,7 +32,8 @@ CI/CD:
 * Build, test, and create an artifact out of the code to be used in deployment
 * Deploy the code simply 
 
-Continuous Delivery: Allows you to automatically deploy code daily, weekly, hourly, etc
+Continuous Delivery: Allows you to automatically deploy code daily, weekly, hourly, etc.
+
 Continuous Deployment: Auto-Deploy each time you commit code
 
 Three DevOps related books were suggested. I have already read The Phoenix Project so need to read the other two.
