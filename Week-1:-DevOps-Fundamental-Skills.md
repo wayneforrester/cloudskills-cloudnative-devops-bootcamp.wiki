@@ -1,4 +1,4 @@
-_Feb. 10th 2021_
+_February 10th 2021_
  
 ## Lecture
 
