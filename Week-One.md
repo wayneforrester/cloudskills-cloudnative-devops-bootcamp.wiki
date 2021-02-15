@@ -1,4 +1,4 @@
-# Week One
+# Intro
 
 Week one of the bootcamp covered some fundamentals of DevOps and included working through the following five projects.
 
