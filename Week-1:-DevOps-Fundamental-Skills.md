@@ -67,11 +67,11 @@ I already have a GitHub account, so I was good to go here.
 
 ### Project 2: Setting up your first Azure environment
 
-I already have an Azure account however my subscription had expired. I setup a new subscription for use in this bootcamp.
+I already have an Azure account however my subscription had expired. Setup a new subscription for use in this bootcamp.
 
 ### Project 3: Setting up your first AWS environment
 
-This is my first-time using AWS so have setup a new account.
+This is my first-time using AWS - setup a new account.
 
 ### Project 4: Setting up projects in GitHub
 
