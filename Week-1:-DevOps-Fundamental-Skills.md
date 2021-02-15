@@ -56,7 +56,7 @@ Mike Pfeiffer presented some extremely important non-technical points that are e
 * Be a high performing team player!
 
 CloudSkills Guiding Principles and Winning Patterns to master:
-![Guiding Principles](https://github.com/wayneforrester/cloudskills-devops-bootcamp/blob/main/docs/images/guiding-principles.png)
+![Guiding Principles](https://github.com/wayneforrester/cloudskills-cloudnative-devops-bootcamp/blob/main/docs/images/guiding-principles.png)
 
 ## Labs
 
@@ -77,7 +77,7 @@ This is my first-time using AWS - setup a new account.
 ### Project 4: Setting up projects in GitHub
 
 New GitHub project is setup and tracking tasks for the bootcamp:
-[CloudSkills DevOps Bootcamp Project](https://github.com/users/wayneforrester/projects/1)
+[CloudSkills Cloud Native DevOps Bootcamp Project](https://github.com/users/wayneforrester/projects/1)
 
 ### Project 5: Setting up your first GitHub Action
 
