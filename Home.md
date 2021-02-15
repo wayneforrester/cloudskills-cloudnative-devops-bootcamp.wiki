@@ -4,7 +4,5 @@ This wiki will host all working notes and projects which are covered in the Clou
 
 The aim here is to document my progress though the bootcamp to aid cementing in the knowledge that is shared.
 
-``
-
-Add below to its own page - will have a separate page for each week:
+Each week has its own dedicated page below.
 
