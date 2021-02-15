@@ -1,4 +1,4 @@
-* [Introduction](./Introduction)
+* [Introduction](./Home)
 * [Week 1: DevOps Fundamental Skills](./Week-1:-DevOps-Fundamental-Skills)
 * [Week 2: Scripting Like a Developer](./Week-2:-Scripting-Like-a-Developer)
 * [Week 3: Infrastructure as Code](./Week-3:-Infrastructure-as-Code)
