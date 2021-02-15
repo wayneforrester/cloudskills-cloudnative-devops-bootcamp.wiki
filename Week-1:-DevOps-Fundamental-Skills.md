@@ -1,5 +1,7 @@
 _Feb. 10th 2021_
  
+## Lecture
+
 The lecture for week one of the bootcamp covered fundamental DevOps skills and behaviours. 
 
 Some of the key talking points discussed by Michael Levan covered the following topics.
@@ -54,6 +56,8 @@ Mike Pfeiffer presented some extremely important non-technical points that are e
 
 CloudSkills Guiding Principles and Winning Patterns to master:
 ![Guiding Principles](https://github.com/wayneforrester/cloudskills-devops-bootcamp/blob/main/docs/images/guiding-principles.png)
+
+## Labs
 
 The practical component this week included working through the following five projects:
 
