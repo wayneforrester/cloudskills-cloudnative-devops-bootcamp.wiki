@@ -116,7 +116,7 @@ GitHub Codespaces:
 In this lab we wrote some reusable and clean python code to deploy an AWS 3S bucket. Buckets are containers for data stored in S3. 
 
 It is important to configure VS Code to use the correct Python interpreter. A good turorial for setting up VS Code for Python can be found [here](https://code.visualstudio.com/docs/python/python-tutorial#_prerequisites).
-Once VS Code has the correct interpreter set, you can run PIP directly form the integrated terminal. PIP is the Python package manager.
+Once VS Code has the correct interpreter set, you can run PIP directly from the integrated terminal. PIP is the Python package manager.
 
 To work with AWS from Python you need to install boto3 which is the AWS SDK for Python. Docs for boto can be found [here](https://boto3.amazonaws.com/v1/documentation/api/latest/index.html).
 
@@ -155,6 +155,11 @@ if __name__ == '__main__':
 Syntax to run the python code from the console to create a bucket resource:
 ```Pwsh
 Python3 ./s3bucket.py cloudskills101
+```
+
+Note: If you have set your home AWS region to one that does not support the bucket resource type you will recieve an error. To resolve this re-set your default region to a compatable one (e.g. us-ease-1) with:
+```Pwsh
+    aws configure
 ```
 
 ### Project 3: Reusable and clean PowerShell code
