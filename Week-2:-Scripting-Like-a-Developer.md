@@ -99,8 +99,8 @@ Install and setup VS Code - I already had VS Code setup for PowerShell and Pytho
 Getting started tips:
 * Add VS Code to path during install.
 * Key Extensions for this weeks labs:
-  * PowerShell from Microsoft.
-  * Python from Microsoft.
+  * [PowerShell Extension from Microsoft](https://marketplace.visualstudio.com/items?itemName=ms-vscode.PowerShell).
+  * [Python Extension from Microsoft](https://marketplace.visualstudio.com/items?itemName=ms-python.python).
 * VS Code Themes: 
   * Good resource for additional themes: [vscodethemes.com](https://vscodethemes.com/)
   * Or search Extensions in VS Code side bar.
