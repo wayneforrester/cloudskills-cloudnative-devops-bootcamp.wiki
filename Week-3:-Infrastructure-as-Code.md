@@ -2,8 +2,7 @@ _February 24th, 2021_
 
 ## Lecture
 
-
-Theory of Infrastructure as Code
+### Theory of Infrastructure as Code
 
 Defining your infra with code and managing it like a software developer.
 
@@ -16,35 +15,32 @@ What's changed:
 Benefits of IaC:
 * Reduce the risks of change.
 * Faster iteration.
-* More reliable systems
-* Faster DR (disaster recovery)
-* Improved speed of troubleshooting
-* Governance and Security
+* More reliable systems.
+* Faster DR (disaster recovery).
+* Improved speed of troubleshooting.
+* Governance and Security.
 
-Self Service Infrastructure
+Self Service Infrastructure:
 * Businesses what users to be able to get their own infra/servers without having to engage with ops.
-
-Build First, Automate Later
 
 There is a big cost upfront for time to write the IaC but payoff comes after in the long-run.
 	
 Core Practices of IaC:
-* Define everything as Code
-  * Reusability - allow more people to use your tools to deploy infra
+* Define everything as Code:
+  * Reusability - allow more people to use your tools to deploy infrastructure.
   * Consistency
-  * Transparency - give other read access to they can see what your infra looks like
-* Validate and Test 
-  * Treat infra like a software application
-* Small Simple Pieces that you can change independently
-  * Modularize your infra/code to make it easy to test and track changes
-  * Being simple brings the ability to innovate more
+  * Transparency - give other read access to they can see what your infrastructure looks like.
+* Validate and Test:
+  * Treat infra like a software application.
+* Small Simple Pieces that you can change independently:
+  * Modularize your infra/code to make it easy to test and track changes.
+  * Being simple brings the ability to innovate more.
 
 Types of Test:
 * Static Analysis - Testing code without running it. Hope to catch most bugs here.
 * Unit Testing - Testing a single unit.
 * Integration Testing - Testing the functionally between two or more units.
 * End-to-End Testing - Testing an entire application infrastructure from the ground up.
-
 
 ## Labs
 
@@ -94,11 +90,9 @@ Typical naming convention, but not a hard requirement:
 
 Terraform uses providers to interact with different products and cloud providers. The provider is the middle man and does the heavy lifting in talking to the various APIs. Providers are doing the magic when building the resources.
 
-How to build a AWS EC2 instance:  
-https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/instance
+How to build a [AWS EC2 instance](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/instance)  
 
-Aws_security_group reference:
-https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/security_group
+Aws_security_group reference: [security_group](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/security_group)
 
 NB: Always refer to Terraform docs when deploying a resource as they give good examples .
 
@@ -187,18 +181,18 @@ Using GOPATH Mode:
 
 By default after installing Go and the VS Code extension, GO111MODULE go env was set to "". 
 
-1. To use GOPATH mode we need to:
+* To use GOPATH mode we need to:
 Disable the Go VS Code extension.
-1. Set the GO111MODULE Go Variable to support auto loading with command:
+* Set the GO111MODULE Go Variable to support auto loading with command:
 ```
 go env -w GO111MODULE=auto
 ```
-1. Download all listed libraries used in code (in import statement), run from inside test folder:
+* Download all listed libraries used in code (in import statement), run from inside test folder:
 ```
 cd test
 Go get -t -v
 ```
-1. To run the tests, authenticate to cloud provider then:
+* To run the tests, authenticate to cloud provider then:
 ```
 Go test -v
 ``` 
@@ -214,11 +208,11 @@ Since this is the preferred method of using modules with Go going forward this i
 See [Setting up your project](https://terratest.gruntwork.io/docs/getting-started/quick-start/#setting-up-your-project)
 
 Steps to setup up project in module-aware mode and configure dependencies:
-1. Change to directory containing the Go project/module:
+* Change to directory containing the Go project/module:
 ```
 cd ./terraform-aws-webserver
 ```
-1. Initialize a new module for tracking dependencies in the root of the project directory:
+* Initialize a new module for tracking dependencies in the root of the project directory:
 ```
 go mod init "<name of module your code will be in>"
 ```
@@ -227,12 +221,12 @@ So in our example:
 go mod init terraform-aws-webserver
 ```
 This creates a go.mod file in the root of the module folder. 
-1. Add missing and remove unused modules. This will fetch any modules under the import statement:
+* Add missing and remove unused modules. This will fetch any modules under the import statement:
 ```
 go mod tidy
 ```
 This creates a go.sum file in the module root folder which list all dependencies.
-1. To run the tests, authenticate to cloud provider then:
+* To run the tests, authenticate to cloud provider then:
 ```
 cd test
 go test -v -timeout 30m
@@ -249,10 +243,10 @@ See the Bicep repo here for getting started and install instructions: [Bicep](ht
 Use the VS Code snippets and shortcuts to generate the resources:
 Ctrl + spacebar for list of snippets etc.
 
-Work flow for Bicep:
+Workflow for Bicep:
 1. Write code in main.bicep
 1. Compile to ARM:
-Bicep build main.bicep
+```Pwsh bicep build main.bicep```
 1. Deploy resulting ARM template:
 ```Pwsh
 Az deployment group create --resource-group rg-arm-demo --template-file ./main.json
