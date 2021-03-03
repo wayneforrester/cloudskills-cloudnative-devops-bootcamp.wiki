@@ -244,10 +244,12 @@ Use the VS Code snippets and shortcuts to generate the resources:
 Ctrl + spacebar for list of snippets etc.
 
 Workflow for Bicep:
-1. Write code in main.bicep
-1. Compile to ARM:
-```Pwsh bicep build main.bicep```
-1. Deploy resulting ARM template:
+* Write code in main.bicep
+* Compile to ARM:
+```Pwsh
+bicep build main.bicep
+```
+* Deploy resulting ARM template:
 ```Pwsh
 Az deployment group create --resource-group rg-arm-demo --template-file ./main.json
 ```
